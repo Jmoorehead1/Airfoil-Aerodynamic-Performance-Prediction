@@ -56,7 +56,6 @@ The next stage should expand to multiple airfoil geometries, Reynolds numbers an
 - [EDA and Baseline Regression Notebook](Airfoil_EDA_Baseline.ipynb)
 - [Input Dataset](naca0012_xfoil_selected_polar.csv)
 - [Numeric Model Results](model_metrics.csv)
-- [Submission and Running Instructions](HOW_TO_SUBMIT.md)
 
 ##### Contact and Further Information
 

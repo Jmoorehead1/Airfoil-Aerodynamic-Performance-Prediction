@@ -19,7 +19,7 @@ How accurately can simple regression models predict lift coefficient (CL) and dr
 #### Data Sources
 
 - **Original source:** [NACA 0012 XFOIL polar CSV](https://github.com/davidoort/aeroacoustics/blob/master/Airfoil_Data/NACA0012/xf-n0012-il-1000000.csv); source header attributes the CSV to AirfoilTools/XFOIL.
-- **Local data file:** [`data/naca0012_xfoil_selected_polar.csv`](data/naca0012_xfoil_selected_polar.csv), containing **73 selected rows from the original polar**, not the complete polar.
+- **Local data file:** [`data/naca0012_xfoil_selected_polar.csv`](naca0012_xfoil_selected_polar.csv), containing **73 selected rows from the original polar**, not the complete polar.
 - Input: angle of attack in degrees; derived features are angle in radians and squared angle.
 - Targets: CL and CD, both dimensionless.
 - Constant study conditions: airfoil NACA 0012; Reynolds number = 1,000,000; Mach number = 0. Neither Reynolds number, speed nor geometry can be learned from variation in this data.

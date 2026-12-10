@@ -45,7 +45,7 @@ On the 15-row **holdout test set**, the baseline linear regression results were:
 
 The CL model achieved a high R² over a random holdout, but a straight-line model cannot fully represent the change in slope near stall. The CD model used squared angle and captured curvature, though its accuracy was lower on the holdout. Both models beat the dummy mean-prediction reference on their respective test sets. **These holdout scores are interpolation estimates on a single smooth simulated polar—not demonstrated accuracy on other airfoils or flight conditions.** With only 15 test rows, the scores can be sensitive to which angles are held out.
 
-**Visual evidence:** [lift and drag curves](lift_drag_curves.png), [drag polar](figures/drag_polar.png), [distributions](figures/distributions.png), [grouped drag and correlations](figures/boxplot_correlations.png), and [observed versus predicted values](figures/test_predictions.png).
+**Visual evidence:** [lift and drag curves](lift_drag_curves.png), [drag polar](drag_polar.png), [distributions](distributions.png), [grouped drag and correlations](boxplot_correlations.png), and [observed versus predicted values](test_predictions.png).
 
 #### Next steps
 
@@ -54,7 +54,7 @@ The next stage should expand to multiple airfoil geometries, Reynolds numbers an
 #### Outline of project
 
 - [EDA and Baseline Regression Notebook](Airfoil_EDA_Baseline.ipynb)
-- [Input Dataset](data/naca0012_xfoil_selected_polar.csv)
+- [Input Dataset](naca0012_xfoil_selected_polar.csv)
 - [Numeric Model Results](model_metrics.csv)
 - [Submission and Running Instructions](HOW_TO_SUBMIT.md)
 
